@@ -1,0 +1,217 @@
+/* Virtue Lock - Legal Pages Stylesheet */
+/* Design: Mindful Apple - matches app design system */
+
+:root {
+  --background: #F8F6F3;
+  --surface: #FFFFFF;
+  --primary: #3D5A80;
+  --accent: #E07A5F;
+  --success: #81B29A;
+  --text-primary: #1D1D1F;
+  --text-secondary: #8E8E93;
+  --border: #E5E5EA;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #1C1C1E;
+    --surface: #2C2C2E;
+    --primary: #64B5F6;
+    --accent: #FFB74D;
+    --success: #81C784;
+    --text-primary: #F5F5F7;
+    --text-secondary: #98989D;
+    --border: #38383A;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  background-color: var(--background);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+header {
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+header .subtitle {
+  font-size: 15px;
+  color: var(--text-secondary);
+}
+
+header .app-name {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+h2 {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-top: 36px;
+  margin-bottom: 12px;
+}
+
+h3 {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-top: 24px;
+  margin-bottom: 8px;
+}
+
+p {
+  font-size: 17px;
+  margin-bottom: 16px;
+  color: var(--text-primary);
+}
+
+ul, ol {
+  margin-bottom: 16px;
+  padding-left: 24px;
+}
+
+li {
+  font-size: 17px;
+  margin-bottom: 8px;
+  color: var(--text-primary);
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-bottom: 16px;
+  background-color: var(--surface);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 15px;
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  font-weight: 600;
+  color: var(--text-secondary);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+td {
+  color: var(--text-primary);
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+.card {
+  background-color: var(--surface);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.effective-date {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+nav {
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  font-size: 15px;
+}
+
+nav a {
+  margin-right: 20px;
+}
+
+/* Support page specific */
+.hero {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.hero h1 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.hero .tagline {
+  font-size: 17px;
+  color: var(--text-secondary);
+}
+
+.faq-item {
+  background-color: var(--surface);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 12px;
+}
+
+.faq-item h3 {
+  margin-top: 0;
+  color: var(--primary);
+}
+
+.faq-item p {
+  margin-bottom: 0;
+  font-size: 15px;
+}
+
+.contact-card {
+  background-color: var(--surface);
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+  margin-top: 24px;
+}
+
+.contact-card .email {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--primary);
+}
